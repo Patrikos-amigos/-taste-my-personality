@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 600">
+<defs>
+<linearGradient id="bun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c649"/><stop offset="1" stop-color="#d98f22"/></linearGradient>
+<linearGradient id="bunb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eab038"/><stop offset="1" stop-color="#c47e1a"/></linearGradient>
+<linearGradient id="pat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2a22"/><stop offset="1" stop-color="#1b1310"/></linearGradient>
+<radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="260" cy="572" rx="215" ry="22" fill="url(#sh)"/>
+<!-- bottom bun -->
+<path d="M60 470 H460 Q470 470 468 490 Q462 545 400 548 H120 Q58 545 52 490 Q50 470 60 470 Z" fill="url(#bunb)"/>
+<!-- patty -->
+<path d="M44 410 Q44 385 70 385 H450 Q476 385 476 410 Q476 470 440 472 H80 Q44 470 44 410 Z" fill="url(#pat)"/>
+<path d="M80 400 Q150 392 230 398" stroke="#fff" stroke-opacity=".12" stroke-width="6" fill="none" stroke-linecap="round"/>
+<!-- tomato -->
+<path d="M52 368 H468 Q482 368 478 386 Q470 408 440 405 H80 Q50 408 42 386 Q38 368 52 368 Z" fill="#d61a1f"/>
+<path d="M70 372 H450" stroke="#ff6a6e" stroke-opacity=".45" stroke-width="5" stroke-linecap="round"/>
+<!-- onion rings -->
+<g fill="none" stroke="#f4e9d6" stroke-width="9" stroke-linecap="round"><path d="M110 352 q40 -14 80 0"/><path d="M230 350 q45 -16 90 0"/><path d="M340 352 q40 -14 80 0"/></g>
+<!-- cheese with drips -->
+<path d="M36 330 H484 L470 352 L430 352 L418 392 Q410 410 402 392 L392 352 L300 352 L292 380 Q286 396 280 380 L272 352 L150 352 L142 402 Q134 424 126 402 L118 352 L52 352 Z" fill="#f6c437"/>
+<path d="M44 336 H476" stroke="#fff" stroke-opacity=".4" stroke-width="5" stroke-linecap="round"/>
+<!-- top bun -->
+<path d="M40 322 Q34 150 260 128 Q486 150 480 322 Q480 338 462 338 H58 Q40 338 40 322 Z" fill="url(#bun)"/>
+<path d="M90 250 Q110 170 200 150" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="12" stroke-linecap="round"/>
+<g fill="#f4e9d6" stroke="#caa86a" stroke-width="1.5">
+<ellipse cx="170" cy="215" rx="13" ry="7" transform="rotate(-20 170 215)"/>
+<ellipse cx="250" cy="185" rx="13" ry="7" transform="rotate(10 250 185)"/>
+<ellipse cx="330" cy="215" rx="13" ry="7" transform="rotate(25 330 215)"/>
+<ellipse cx="215" cy="260" rx="13" ry="7" transform="rotate(5 215 260)"/>
+<ellipse cx="300" cy="268" rx="13" ry="7" transform="rotate(-15 300 268)"/>
+<ellipse cx="385" cy="270" rx="13" ry="7" transform="rotate(30 385 270)"/>
+<ellipse cx="130" cy="280" rx="13" ry="7" transform="rotate(-30 130 280)"/>
+<ellipse cx="255" cy="305" rx="13" ry="7"/>
+</g>
+<!-- toothpick with flag -->
+<line x1="260" y1="30" x2="260" y2="300" stroke="#e8d9b8" stroke-width="7" stroke-linecap="round"/>
+<path d="M263 36 L350 62 L263 92 Z" fill="#d61a1f"/>
+<path d="M263 36 L350 62 L263 92 Z" fill="none" stroke="#f4e9d6" stroke-width="3"/>
+</svg>
