@@ -3,7 +3,7 @@
 Personalizovaná produktová webová stránka limitované edice plechovky **Let It Happen**.
 Projekt vznikl jako školní zadání „Taste Your Personality“. Nejde o reklamu na Coca-Colu, ale o reklamu na mě v podobě Coca-Coly.
 
-**Živá ukázka:** https://TVOJE-JMENO.github.io/taste-my-personality/
+**Živá ukázka:** https://Patrik.github.io/taste-my-personality/
 
 ## Koncept
 
