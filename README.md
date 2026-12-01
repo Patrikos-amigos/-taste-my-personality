@@ -3,7 +3,7 @@
 Personalizovaná produktová webová stránka limitované edice plechovky **Let It Happen**.
 Projekt vznikl jako školní zadání „Taste Your Personality“. Nejde o reklamu na Coca-Colu, ale o reklamu na mě v podobě Coca-Coly.
 
-**Živá ukázka:** https://patrikos-amigos.github.io/-taste-my-personality/
+**Živá ukázka:** https://TVOJE-JMENO.github.io/taste-my-personality/
 
 ## Koncept
 
@@ -24,8 +24,8 @@ Plechovka stojí na klávesnici, za ní se točí gramofonová deska a okolo le�
 
 ## Animace a interakce
 
-- Plechovka levituje a po najetí myší (na mobilu po klepnutí) se otočí na zadní stranu a vyletí nahoru.
-- Předměty se při pohybu kurzoru pohybují různou rychlostí (parallax) a při otočení plechovky se rozjedou.
+- Plechovka levituje a po najetí myší (na mobilu po klepnutí, z klávesnice přes Tab) se otočí na zadní stranu a vyletí nahoru. Vše je čisté CSS (`:hover`, `:focus` a `:has()`), stránka **neobsahuje žádný JavaScript**.
+- Při otočení plechovky se předměty (klávesnice, sluchátka, burger) rozjedou.
 - Gramofonová deska se plynule otáčí, equalizer v hlavičce se hýbe.
 - Při nastavení „omezit pohyb“ v systému se animace vypnou.
 
@@ -37,7 +37,6 @@ taste-my-personality/
 ├── favicon.svg
 ├── README.md
 ├── css/style.css
-├── js/script.js
 ├── fonts/            Anton, Poppins
 └── images/           can-front.png, can-back.png, mockup.png,
                       headphones.svg, keyboard.svg, burger.svg
@@ -45,7 +44,7 @@ taste-my-personality/
 
 ## Zdroje a použité materiály
 
-- **Startovní projekt:** Coca-Cola-3D-Rotation od Umesh Joshi (Ralph) z GitHubu. Z něj je převzatý princip otáčení plechovky pomocí `mask-image` a `background-blend-mode` a obrázek `images/mockup.png` (stříbrná plechovka). Zbytek (HTML, CSS, JS, kompozice) je přepsaný.
+- **Startovní projekt:** Coca-Cola-3D-Rotation od Umesh Joshi (Ralph) z GitHubu. Z něj je převzatý princip otáčení plechovky pomocí `mask-image` a `background-blend-mode` a obrázek `images/mockup.png` (stříbrná plechovka). Zbytek (HTML, CSS, kompozice) je přepsaný.
 - **Potisk plechovky** (`can-front.png`, `can-back.png`) jsem vytvořil sám pomocí SVG a vyrenderoval do PNG.
 - **Sluchátka, klávesnice, burger** jsou vlastní SVG ilustrace.
 - **Fonty:** [Anton](https://fonts.google.com/specimen/Anton) a [Poppins](https://fonts.google.com/specimen/Poppins), obě pod licencí SIL Open Font License. Kurzíva na plechovce je TeX Gyre Chorus (GUST Font License).
